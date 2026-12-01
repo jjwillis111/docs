@@ -30,5 +30,10 @@
   {
     "title": "Hi everyone,",
     "file": "docs/hi-everyone.html"
+  },
+  {
+    "title": "Hi everyone 2",
+    "file": "docs/hi-everyone-2.html",
+    "description": "https://www.linkedin.com/in/jjwillis111/"
   }
 ]
